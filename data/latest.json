@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-11-28T13:32:56.157Z",
+  "generatedAt": "2026-11-28T21:16:03.722Z",
   "game": {
     "universeId": 10475370654,
     "placeId": 71265564299629,
-    "name": "[TITLE UNAVAILABLE]",
-    "description": "[DESCRIPTION UNAVAILABLE]",
+    "name": "[🥚 EGG ISLAND] Sell Water!",
+    "description": "[🥚 EGG ISLAND] Sell Water!\n\nPlace Vending Machines! Sell water! Get rich!\n\n🆕 UPDATE: EGG ISLAND!\n🥚 Cross the bridge to 9 biomes and steal eggs from the nests\n🐔 Every biome has a guard, Chicken to T-Rex, and it WILL chase you\n🏃 Train Speed on your treadmill to outrun the guards\n🐣 Get home and your egg hatches into a surprise machine\n👋 Slap an egg carrier with the bat and the egg goes back\n🌋 Rebirth to unlock the far biomes and their rarest eggs\n\n🥷 Steal machines from other factories and run them home\n🔒 Lock your factory to keep raiders out\n😜 Taunt other players with emotes (press T)\n👑 The #1 player becomes a golden statue\n🌊 WATER RUSH and MEGA RUSH events\n\n🐄 Give thirsty animals water for cash\n🎁 Daily gifts, streaks and fast rebirths\n\n🥤 15 machines, Basic to INFINITY\n⭐ Merge two of a kind, a 5⭐ machine earns 700x\n🏗️ Belts, collectors and upgraders\n🧪 Potions for luck, earnings and speed\n🎟️ Code RELEASE! for a 2x income potion\n\n",
     "creator": {
-      "id": 0,
-      "name": "[UNKNOWN]",
+      "id": 794774676,
+      "name": "SellWater!",
       "type": "Group",
       "isRNVAccount": false,
       "hasVerifiedBadge": false
     },
-    "created": "0001-01-01T05:51:00Z",
-    "updated": "0001-01-01T05:51:00Z",
-    "maxPlayers": 0,
-    "genre": null,
+    "created": "2026-07-09T20:39:08.755Z",
+    "updated": "2026-10-29T21:40:54.555Z",
+    "maxPlayers": 6,
+    "genre": "All",
     "price": null,
     "icon": "https://tr.rbxcdn.com/180DAY-caeafaa0bdbb9a64d0f23b3f1583f40b/512/512/Image/Png/noFilter",
     "url": "https://www.roblox.com/games/71265564299629"
@@ -26,19 +26,19 @@
     "ccuChange6h": null,
     "ccuChange24h": null,
     "ccuChange7d": null,
-    "visits": 0,
-    "visitsLast24h": 0,
-    "visitsLast7d": 0,
+    "visits": 81345,
+    "visitsLast24h": 81345,
+    "visitsLast7d": 81345,
     "visitsPerHour": 0,
     "favorites": 255,
     "favoritesLast24h": 0,
-    "favoritesPerVisitPct": null,
+    "favoritesPerVisitPct": 0.313,
     "upVotes": 67,
     "downVotes": 45,
     "ratingPct": 59.821,
     "ratingChange24h": 0,
     "totalVotes": 112,
-    "votesPerVisitPct": null,
+    "votesPerVisitPct": 0.138,
     "serverCount": 0,
     "serverCapacity": 0,
     "serversFull": 0,
@@ -52,14 +52,14 @@
     "entryBadgeWinRate": null,
     "badgeFunnel": [],
     "uptimePct": 9.4,
-    "samples": 492,
+    "samples": 493,
     "trackingSince": "2026-08-27T22:49:09.871Z"
   },
   "records": {
     "peakCcu": 239,
     "peakCcuAt": "2026-09-07T19:12:00.888Z",
-    "peakVisitsPerDay": 9333,
-    "peakVisitsPerDayAt": "2026-09-06",
+    "peakVisitsPerDay": 81345,
+    "peakVisitsPerDayAt": "2026-11-28",
     "bestRatingPct": 59.821,
     "bestRatingPctAt": "2026-10-04T00:08:24.141Z",
     "firstSeen": "2026-08-27T22:49:09.871Z"
@@ -77,9 +77,9 @@
       "name": "Sell Water to RULE THE WORLD",
       "universeId": 6783518913,
       "placeId": 130228063094790,
-      "ccu": 33,
-      "visits": 46375592,
-      "favorites": 451249,
+      "ccu": 22,
+      "visits": 46376787,
+      "favorites": 451241,
       "ratingPct": 96.45
     }
   ],
@@ -90,6 +90,6 @@
   },
   "health": {
     "errors": {},
-    "runtimeMs": 1025
+    "runtimeMs": 986
   }
 }
