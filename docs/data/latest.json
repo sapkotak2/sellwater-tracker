@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T00:53:58.345Z",
+  "generatedAt": "2026-11-30T09:19:39.063Z",
   "game": {
     "universeId": 10475370654,
     "placeId": 71265564299629,
@@ -21,14 +21,14 @@
     "url": "https://www.roblox.com/games/71265564299629"
   },
   "live": {
-    "ccu": 0,
-    "ccuChange1h": null,
+    "ccu": 1,
+    "ccuChange1h": 0,
     "ccuChange6h": null,
     "ccuChange24h": null,
     "ccuChange7d": null,
-    "visits": 81388,
-    "visitsLast24h": 43,
-    "visitsLast7d": 81388,
+    "visits": 81415,
+    "visitsLast24h": 69,
+    "visitsLast7d": 81415,
     "visitsPerHour": 0,
     "favorites": 255,
     "favoritesLast24h": 0,
@@ -51,8 +51,8 @@
     "badgeAwardsPastDay": 0,
     "entryBadgeWinRate": null,
     "badgeFunnel": [],
-    "uptimePct": 8.3,
-    "samples": 497,
+    "uptimePct": 8.7,
+    "samples": 498,
     "trackingSince": "2026-08-27T22:49:09.871Z"
   },
   "records": {
@@ -77,9 +77,9 @@
       "name": "Sell Water to RULE THE WORLD",
       "universeId": 6783518913,
       "placeId": 130228063094790,
-      "ccu": 21,
-      "visits": 46379623,
-      "favorites": 451228,
+      "ccu": 10,
+      "visits": 46380076,
+      "favorites": 451227,
       "ratingPct": 96.45
     }
   ],
@@ -90,6 +90,6 @@
   },
   "health": {
     "errors": {},
-    "runtimeMs": 983
+    "runtimeMs": 939
   }
 }
