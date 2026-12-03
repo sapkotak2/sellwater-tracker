@@ -1174,5 +1174,17 @@
     "ratingPct": 59.821,
     "peakCcu": 1,
     "avgCcu": 1
+  },
+  {
+    "date": "2026-12-03",
+    "visits": 81578,
+    "visitsGained": 58,
+    "favorites": 257,
+    "favoritesGained": 1,
+    "upVotes": 67,
+    "downVotes": 45,
+    "ratingPct": 59.821,
+    "peakCcu": null,
+    "avgCcu": 0
   }
 ]
