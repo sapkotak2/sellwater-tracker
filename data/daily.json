@@ -1225,13 +1225,13 @@
   },
   {
     "date": "2026-12-07",
-    "visits": 81593,
-    "visitsGained": 0,
-    "favorites": 257,
-    "favoritesGained": 0,
+    "visits": 81595,
+    "visitsGained": 2,
+    "favorites": 256,
+    "favoritesGained": -1,
     "upVotes": 67,
-    "downVotes": 45,
-    "ratingPct": 59.821,
+    "downVotes": 46,
+    "ratingPct": 59.292,
     "peakCcu": null,
     "avgCcu": 0
   }

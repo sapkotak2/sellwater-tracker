@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T09:18:16.839Z",
+  "generatedAt": "2026-12-07T23:01:01.994Z",
   "game": {
     "universeId": 10475370654,
     "placeId": 71265564299629,
@@ -25,20 +25,20 @@
     "ccuChange1h": null,
     "ccuChange6h": null,
     "ccuChange24h": null,
-    "ccuChange7d": -100,
-    "visits": 81593,
+    "ccuChange7d": null,
+    "visits": 81595,
     "visitsLast24h": 2,
-    "visitsLast7d": 178,
+    "visitsLast7d": 145,
     "visitsPerHour": 0,
-    "favorites": 257,
-    "favoritesLast24h": 0,
-    "favoritesPerVisitPct": 0.315,
+    "favorites": 256,
+    "favoritesLast24h": -1,
+    "favoritesPerVisitPct": 0.314,
     "upVotes": 67,
-    "downVotes": 45,
-    "ratingPct": 59.821,
-    "ratingChange24h": 0,
-    "totalVotes": 112,
-    "votesPerVisitPct": 0.137,
+    "downVotes": 46,
+    "ratingPct": 59.292,
+    "ratingChange24h": -0.53,
+    "totalVotes": 113,
+    "votesPerVisitPct": 0.138,
     "serverCount": 0,
     "serverCapacity": 0,
     "serversFull": 0,
@@ -52,7 +52,7 @@
     "entryBadgeWinRate": null,
     "badgeFunnel": [],
     "uptimePct": 9,
-    "samples": 513,
+    "samples": 514,
     "trackingSince": "2026-08-27T22:49:09.871Z"
   },
   "records": {
@@ -77,9 +77,9 @@
       "name": "Sell Water to RULE THE WORLD",
       "universeId": 6783518913,
       "placeId": 130228063094790,
-      "ccu": 13,
-      "visits": 46393180,
-      "favorites": 451151,
+      "ccu": 15,
+      "visits": 46394425,
+      "favorites": 451147,
       "ratingPct": 96.45
     }
   ],
@@ -90,6 +90,6 @@
   },
   "health": {
     "errors": {},
-    "runtimeMs": 1062
+    "runtimeMs": 1296
   }
 }
