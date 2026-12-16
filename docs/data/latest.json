@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T15:39:37.582Z",
+  "generatedAt": "2026-12-16T07:28:12.644Z",
   "game": {
     "universeId": 10475370654,
     "placeId": 71265564299629,
@@ -27,11 +27,11 @@
     "ccuChange24h": null,
     "ccuChange7d": null,
     "visits": 81605,
-    "visitsLast24h": 0,
-    "visitsLast7d": 8,
+    "visitsLast24h": null,
+    "visitsLast7d": 6,
     "visitsPerHour": 0,
     "favorites": 256,
-    "favoritesLast24h": 0,
+    "favoritesLast24h": null,
     "favoritesPerVisitPct": 0.314,
     "upVotes": 67,
     "downVotes": 46,
@@ -52,7 +52,7 @@
     "entryBadgeWinRate": null,
     "badgeFunnel": [],
     "uptimePct": 8,
-    "samples": 527,
+    "samples": 528,
     "trackingSince": "2026-08-27T22:49:09.871Z"
   },
   "records": {
@@ -78,8 +78,8 @@
       "universeId": 6783518913,
       "placeId": 130228063094790,
       "ccu": 16,
-      "visits": 46409037,
-      "favorites": 451028,
+      "visits": 46410000,
+      "favorites": 451029,
       "ratingPct": 96.45
     }
   ],
@@ -90,6 +90,6 @@
   },
   "health": {
     "errors": {},
-    "runtimeMs": 1003
+    "runtimeMs": 1076
   }
 }
