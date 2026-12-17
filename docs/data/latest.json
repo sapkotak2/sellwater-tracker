@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T05:57:54.830Z",
+  "generatedAt": "2026-12-17T12:30:33.903Z",
   "game": {
     "universeId": 10475370654,
     "placeId": 71265564299629,
@@ -52,7 +52,7 @@
     "entryBadgeWinRate": null,
     "badgeFunnel": [],
     "uptimePct": 8,
-    "samples": 531,
+    "samples": 532,
     "trackingSince": "2026-08-27T22:49:09.871Z"
   },
   "records": {
@@ -77,9 +77,9 @@
       "name": "Sell Water to RULE THE WORLD",
       "universeId": 6783518913,
       "placeId": 130228063094790,
-      "ccu": 19,
-      "visits": 46411530,
-      "favorites": 451014,
+      "ccu": 17,
+      "visits": 46411988,
+      "favorites": 451012,
       "ratingPct": 96.45
     }
   ],
@@ -90,6 +90,6 @@
   },
   "health": {
     "errors": {},
-    "runtimeMs": 950
+    "runtimeMs": 1439
   }
 }
