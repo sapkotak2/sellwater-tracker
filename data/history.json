@@ -9358,5 +9358,21 @@
     "avgFps": null,
     "badgeAwardsTotal": null,
     "badgeAwardsPastDay": null
+  },
+  {
+    "iso": "2026-12-29T18:59:23.957Z",
+    "epoch": 1798570763957,
+    "ccu": 0,
+    "visits": 81630,
+    "favorites": 256,
+    "upVotes": 67,
+    "downVotes": 46,
+    "ratingPct": 59.292,
+    "servers": 0,
+    "avgServerFill": null,
+    "avgPing": null,
+    "avgFps": null,
+    "badgeAwardsTotal": null,
+    "badgeAwardsPastDay": null
   }
 ]
