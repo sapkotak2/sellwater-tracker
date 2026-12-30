@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T14:41:22.656Z",
+  "generatedAt": "2026-12-30T20:55:10.585Z",
   "game": {
     "universeId": 10475370654,
     "placeId": 71265564299629,
@@ -52,7 +52,7 @@
     "entryBadgeWinRate": null,
     "badgeFunnel": [],
     "uptimePct": 2.8,
-    "samples": 589,
+    "samples": 590,
     "trackingSince": "2026-08-27T22:49:09.871Z"
   },
   "records": {
@@ -78,8 +78,8 @@
       "universeId": 6783518913,
       "placeId": 130228063094790,
       "ccu": 14,
-      "visits": 46433237,
-      "favorites": 450734,
+      "visits": 46433722,
+      "favorites": 450727,
       "ratingPct": 96.44
     }
   ],
@@ -90,6 +90,6 @@
   },
   "health": {
     "errors": {},
-    "runtimeMs": 1931
+    "runtimeMs": 1159
   }
 }
